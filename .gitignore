@@ -1,0 +1,14 @@
+# Dependencias
+node_modules/
+
+# Build
+build/
+
+# Variables de entorno - NO subir esto a GitHub
+.env
+.env.local
+.env.production
+
+# Editor
+.DS_Store
+.vscode/
